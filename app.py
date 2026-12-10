@@ -11,9 +11,9 @@ uploaded_file=st.file_uploader("Upload your textbook", type="pdf")
 Query=st.text_input("Ask a question")
 if not uploaded_file or not Query:
     st.stop()
-embedding_model=HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
+# embedding_model=HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
 
-# embedding_model=HuggingFaceEmbeddings(model_name="Qwen/Qwen3-Embedding-0.6B")
+embedding_model=HuggingFaceEmbeddings(model_name="Qwen/Qwen3-Embedding-0.6B")
 # embedding_model=HuggingFaceEmbeddings(
 #     model_name="Qwen/Qwen3-Embedding-0.6B",
 #     model_kwargs={"model_kwargs": {"dtype": "float32"}},
